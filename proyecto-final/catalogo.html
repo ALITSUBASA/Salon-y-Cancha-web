@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo | SALÓN &amp; CANCHA</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23198754'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif'%3ESC%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">
+          SALÓN &amp; <span class="text-metallic">CANCHA</span>
+        </a>
+        <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" href="catalogo.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="recursos.html">Recursos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+          <button id="themeToggleBtn" type="button" class="btn btn-outline-warning btn-sm fw-semibold">
+            Modo Claro
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+        <div>
+          <span class="hero-badge">EQUIPAMIENTO SELECCIONADO</span>
+          <h1 class="display-5 fw-bold mb-1">Catálogo de <span class="text-metallic">Productos</span></h1>
+          <p class="mb-0">Filtra por categoría o haz clic en <strong>Ver detalles</strong> para revisar especificaciones completas.</p>
+        </div>
+
+        <!-- Botones de filtro JS -->
+        <div class="btn-group flex-wrap" role="group" aria-label="Filtrar productos por categoría">
+          <button type="button" class="btn btn-outline-success active" data-filter="todos">Todos</button>
+          <button type="button" class="btn btn-outline-success" data-filter="calzado">Calzado</button>
+          <button type="button" class="btn btn-outline-success" data-filter="indumentaria">Indumentaria</button>
+          <button type="button" class="btn btn-outline-success" data-filter="accesorios">Accesorios</button>
+        </div>
+      </div>
+
+      
+      <section class="row g-4" id="catalogGrid">
+        
+        <div class="col-md-6 col-lg-4 catalog-item" data-category="calzado">
+          <article class="card product-card h-100">
+            <img src="img/prod-zapatilla-ic.jpg" class="card-img-top" alt="Zapatilla Futsal Apex IC suela goma" />
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-success mb-2 align-self-start">Calzado</span>
+              <h2 class="h5 card-title fw-bold">Zapatilla Futsal Apex IC</h2>
+              <p class="card-text">Suela de goma natural sin marcas con punto de pivote para giros rápidos en coliseo.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                <span class="price-tag">Bs. 320</span>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-warning"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-title="Zapatilla Futsal Apex IC"
+                  data-category-label="Calzado · Piso Salón / Parquet"
+                  data-price="Bs. 320"
+                  data-img="img/prod-zapatilla-ic.jpg"
+                  data-description="Diseñada para futsal en coliseos y superficies lisas. Combina capellada sintética flexible con refuerzo frontal de ante para disparos de empeine y puntera."
+                  data-specs="Tallas: 38 a 44 · Suela: Caucho IC anti-huella · Peso aprox.: 245 g"
+                >
+                  Ver detalles
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        
+        <div class="col-md-6 col-lg-4 catalog-item" data-category="calzado">
+          <article class="card product-card h-100">
+            <img src="img/prod-zapatilla-tf.jpg" class="card-img-top" alt="Zapatilla Turf Vértice TF para césped sintético" />
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-success mb-2 align-self-start">Calzado</span>
+              <h2 class="h5 card-title fw-bold">Zapatilla Turf Vértice TF</h2>
+              <p class="card-text">Multitaco de baja densidad ideal para canchas sintéticas y superficies firmes al aire libre.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                <span class="price-tag">Bs. 340</span>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-warning"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-title="Zapatilla Turf Vértice TF"
+                  data-category-label="Calzado · Césped Sintético / Cancha"
+                  data-price="Bs. 340"
+                  data-img="img/prod-zapatilla-tf.jpg"
+                  data-description="Entresuela de EVA de doble densidad para absorber impactos en canchas sintéticas de uso intenso sin sacrificar sensibilidad en el pase."
+                  data-specs="Tallas: 39 a 44 · Suela: Multitaco TF · Amortiguación: EVA alta densidad"
+                >
+                  Ver detalles
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        
+        <div class="col-md-6 col-lg-4 catalog-item" data-category="indumentaria">
+          <article class="card product-card h-100">
+            <img src="img/prod-camiseta-pro.jpg" class="card-img-top" alt="Camiseta Térmica Dry-Fit Esmeralda" />
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-success mb-2 align-self-start">Indumentaria</span>
+              <h2 class="h5 card-title fw-bold">Camiseta Dry-Fit Esmeralda</h2>
+              <p class="card-text">Tejido de microperforación rápida que evacúa el sudor en partidos de alta intensidad.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                <span class="price-tag">Bs. 115</span>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-warning"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-title="Camiseta Dry-Fit Esmeralda"
+                  data-category-label="Indumentaria · Rendimiento"
+                  data-price="Bs. 115"
+                  data-img="img/prod-camiseta-pro.jpg"
+                  data-description="Corte ergonómico con costuras planas para evitar rozaduras durante sprints y coberturas defensivas. Disponible para personalización de equipo."
+                  data-specs="Tallas: S, M, L, XL · Material: Poliéster 100% microfibra · Secado rápido"
+                >
+                  Ver detalles
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        
+        <div class="col-md-6 col-lg-4 catalog-item" data-category="indumentaria">
+          <article class="card product-card h-100">
+            <img src="img/prod-buzo-altura.jpg" class="card-img-top" alt="Buzo de Entrenamiento Carbono" />
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-success mb-2 align-self-start">Indumentaria</span>
+              <h2 class="h5 card-title fw-bold">Buzo de Entrenamiento Carbono</h2>
+              <p class="card-text">Chaqueta y pantalón entallado con cierres en tobillo para entradas en calor en frío o altura.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                <span class="price-tag">Bs. 230</span>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-warning"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-title="Buzo de Entrenamiento Carbono"
+                  data-category-label="Indumentaria · Pre-Partido y Frío"
+                  data-price="Bs. 230"
+                  data-img="img/prod-buzo-altura.jpg"
+                  data-description="Conjunto liviano cortaviento ideal para traslados, calentamiento previo y sesiones en horarios nocturnos o de baja temperatura."
+                  data-specs="Tallas: S, M, L, XL · Incluye: Casaca + pantalón · Bolsillos con cierre"
+                >
+                  Ver detalles
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        
+        <div class="col-md-6 col-lg-4 catalog-item" data-category="accesorios">
+          <article class="card product-card h-100">
+            <img src="img/prod-balon-futsal.jpg" class="card-img-top" alt="Balón Futsal Bajo Rebote Nº 4" />
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-success mb-2 align-self-start">Accesorios</span>
+              <h2 class="h5 card-title fw-bold">Balón Futsal Bajo Rebote Nº 4</h2>
+              <p class="card-text">Cámara de rebote controlado para juego rasante, pases filtrados y definición rápida.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                <span class="price-tag">Bs. 165</span>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-warning"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-title="Balón Futsal Bajo Rebote Nº 4"
+                  data-category-label="Accesorios · Balones"
+                  data-price="Bs. 165"
+                  data-img="img/prod-balon-futsal.jpg"
+                  data-description="Cubierta texturizada de PU resistente a la abrasión con rebote calibrado para superficies duras y cubiertas."
+                  data-specs="Tamaño: Nº 4 oficial futsal · Circunferencia: 62–64 cm · Rebote controlado"
+                >
+                  Ver detalles
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        
+        <div class="col-md-6 col-lg-4 catalog-item" data-category="accesorios">
+          <article class="card product-card h-100">
+            <img src="img/prod-espinilleras.jpg" class="card-img-top" alt="Espinilleras Anatómicas Shield Pro" />
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-success mb-2 align-self-start">Accesorios</span>
+              <h2 class="h5 card-title fw-bold">Espinilleras Anatómicas Shield Pro</h2>
+              <p class="card-text">Carcasa rígida de bajo perfil con respaldo acolchado que protege sin restar movilidad.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3">
+                <span class="price-tag">Bs. 85</span>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-warning"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-title="Espinilleras Anatómicas Shield Pro"
+                  data-category-label="Accesorios · Protección"
+                  data-price="Bs. 85"
+                  data-img="img/prod-espinilleras.jpg"
+                  data-description="Ajuste contorneado a la tibia con espuma EVA de absorción de impactos para partidos de liga y torneos competitivos."
+                  data-specs="Tallas: S, M, L · Carcasa: Polipropileno + EVA · Incluye manga de sujeción"
+                >
+                  Ver detalles
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal dinámico de producto -->
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <small id="modalCategory" class="text-metallic d-block fw-semibold"></small>
+            <h2 class="modal-title h4 fw-bold mb-0" id="modalTitle">Detalle del Producto</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-5">
+              <img id="modalImg" src="" alt="" class="img-fluid rounded-3 w-100" style="max-height: 240px; object-fit: cover;" />
+            </div>
+            <div class="col-md-7">
+              <div class="price-tag mb-2" id="modalPrice"></div>
+              <p id="modalDescription" class="mb-3"></p>
+              <div class="p-3 rounded-2 bg-surface-custom border small">
+                <strong class="text-metallic d-block mb-1">Ficha Técnica:</strong>
+                <span id="modalSpecs"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <a href="contacto.html" class="btn btn-success fw-semibold">Consultar / Pedir</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-custom py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div>
+        <strong class="text-metallic">SALÓN &amp; CANCHA</strong> — Equipamiento Deportivo para Futsal y Fútbol.
+        <p class="mb-0 small">Atención en La Paz y El Alto, Bolivia · contacto@salonycancha.bo</p>
+      </div>
+      <div class="d-flex gap-3 small">
+        <a class="link-light text-decoration-none" href="index.html">Inicio</a>
+        <a class="link-light text-decoration-none" href="recursos.html">Recursos</a>
+        <a class="link-light text-decoration-none" href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
