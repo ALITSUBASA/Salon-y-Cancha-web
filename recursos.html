@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recursos y Guías | SALÓN &amp; CANCHA</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23198754'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif'%3ESC%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">
+          SALÓN &amp; <span class="text-metallic">CANCHA</span>
+        </a>
+        <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="catalogo.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" href="recursos.html">Recursos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-semibold" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+          <button id="themeToggleBtn" type="button" class="btn btn-outline-warning btn-sm fw-semibold">
+            Modo Claro
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <section class="mb-5">
+        <span class="hero-badge">CENTRO DE CONSULTA TÉCNICA</span>
+        <h1 class="display-5 fw-bold mb-2">Guías, <span class="text-metallic">Preguntas Frecuentes</span> y Multimedia</h1>
+        <p class="lead">Todo lo que necesitas saber antes de elegir calzado, balón o indumentaria para tu próximo partido.</p>
+      </section>
+
+      
+      <section class="mb-5">
+        <h2 class="h3 fw-bold mb-3">Guía Rápida y Preguntas Frecuentes</h2>
+        <div class="accordion" id="guidesAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingOne">
+              <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                1. ¿Cómo elegir entre suela lisa (IC) y multitaco (TF)?
+              </button>
+            </h3>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#guidesAccordion">
+              <div class="accordion-body">
+                Usa <strong>suela lisa (IC)</strong> en coliseos, parquet, piso flotante o cemento liso bajo techo: ofrece contacto pleno y rotaciones controladas. Elige <strong>multitaco (TF)</strong> cuando juegues en césped sintético o superficies exteriores con leve rugosidad para evitar resbalones.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                2. ¿Cómo cuidar las zapatillas y balones para alargar su vida útil?
+              </button>
+            </h3>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#guidesAccordion">
+              <div class="accordion-body">
+                Retira el polvo de la suela después de jugar con un paño ligeramente húmedo, sécalas a la sombra (nunca junto a fuentes de calor directo) y evita lavarlas en lavadora. Mantén los balones en su presión recomendada y guárdalos lejos de objetos punzantes.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                3. ¿Hacen pedidos personalizados para equipos o ligas?
+              </button>
+            </h3>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#guidesAccordion">
+              <div class="accordion-body">
+                Sí. Para planteles desde 8 jugadores podemos armar cotizaciones combinadas de camisetas, shorts, medias y balones. Escríbenos desde la sección de <a href="contacto.html" class="text-metallic">Contacto</a> indicando cantidad y tallas estimadas.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                4. ¿Qué pasa si la talla de calzado no me queda exacta?
+              </button>
+            </h3>
+            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#guidesAccordion">
+              <div class="accordion-body">
+                Aceptamos cambios de talla dentro de los primeros 5 días posteriores a la entrega, siempre que el calzado conserve su caja original y la suela esté limpia, sin uso en cancha.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="row g-4 align-items-start">
+        <div class="col-lg-6">
+          <article class="p-4 rounded-3 product-card">
+            <h2 class="h4 text-metallic mb-3">Video: Fundamentos y Dinámica de Futsal</h2>
+            <p class="small mb-3">Referencia audiovisual sobre control de balón, movilidad y trabajo en espacios reducidos.</p>
+            <div class="ratio ratio-16x9 rounded-2 overflow-hidden border">
+              <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/LLEGlZp0jiM?si=mWRcRt7eIeID2uZb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <p class="small mt-2 mb-0 text-muted">Nota: Fundamentos y Dinámica de Futsal.</p>
+          </article>
+        </div>
+
+        <div class="col-lg-6">
+          <article class="p-4 rounded-3 product-card">
+            <h2 class="h4 text-metallic mb-3">Galería de Cancha y Detalles</h2>
+            <div class="row g-3">
+              <div class="col-6">
+                <img src="img/galeria-1.jpg" alt="Detalle de suela de goma para futsal" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+              <div class="col-6">
+                <img src="img/galeria-2.jpg" alt="Balón en línea de banda antes del partido" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+              <div class="col-6">
+                <img src="img/galeria-3.jpg" alt="Camisetas listas en vestuario deportivo" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+              <div class="col-6">
+                <img src="img/galeria-4.jpg" alt="Coliseo preparado para encuentro de futsal" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="row g-4 align-items-start">
+        <div class="col-lg-6">
+          <article class="p-4 rounded-3 product-card">
+            <h2 class="h4 text-metallic mb-3">Video: Fundamentos y Dinámica de Futbol</h2>
+            <p class="small mb-3">Referencia audiovisual sobre control de balón, movilidad y trabajo en espacios reducidos.</p>
+            <div class="ratio ratio-16x9 rounded-2 overflow-hidden border">
+              <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ztgQXYFOGa0?si=3r_7qmLsCTjI2Mwd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <p class="small mt-2 mb-0 text-muted">Nota: Fundamentos y Dinámica de Futbol.</p>
+          </article>
+        </div>
+
+        <div class="col-lg-6">
+          <article class="p-4 rounded-3 product-card">
+            <h2 class="h4 text-metallic mb-3">Galería de Cancha y Detalles</h2>
+            <div class="row g-3">
+              <div class="col-6">
+                <img src="img/galeria-5.jpg" alt="Detalle de suela de goma para futsal" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+              <div class="col-6">
+                <img src="img/galeria-6.jpg" alt="Balón en medio de la cancha antes del partido" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+              <div class="col-6">
+                <img src="img/galeria-7.jpg" alt="Camisetas listas en vestuario deportivo" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+              <div class="col-6">
+                <img src="img/galeria-8.jpg" alt="Estadio preparado para encuentro de futbol" class="img-fluid rounded-2 w-100" style="height: 150px; object-fit: cover;" />
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer-custom py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div>
+        <strong class="text-metallic">SALÓN &amp; CANCHA</strong> — Equipamiento Deportivo para Futsal y Fútbol.
+        <p class="mb-0 small">Atención en La Paz y El Alto, Bolivia · contacto@salonycancha.bo</p>
+      </div>
+      <div class="d-flex gap-3 small">
+        <a class="link-light text-decoration-none" href="index.html">Inicio</a>
+        <a class="link-light text-decoration-none" href="catalogo.html">Catálogo</a>
+        <a class="link-light text-decoration-none" href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

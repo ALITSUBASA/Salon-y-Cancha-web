@@ -1,0 +1,167 @@
+:root {
+  --bg-main: #111614;
+  --bg-surface: #1a221f;
+  --bg-card: #1f2925;
+  --text-main: #f1f5f3;
+  --text-muted: #b4c2bc;
+  --accent-primary: #198754;
+  --accent-secondary: #c5a059;
+  --border-subtle: rgba(197, 160, 89, 0.25);
+}
+
+body.light-theme {
+  --bg-main: #f4f7f5;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+  --text-main: #151c19;
+  --text-muted: #4b5a53;
+  --accent-primary: #146c43;
+  --accent-secondary: #9a7428;
+  --border-subtle: rgba(20, 108, 67, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  margin: 0;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.text-metallic {
+  color: var(--accent-secondary) !important;
+}
+
+.bg-surface-custom {
+  background-color: var(--bg-surface);
+}
+
+.navbar-custom {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+  color: var(--text-main);
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: var(--accent-secondary);
+}
+
+
+.hero-section {
+  background: linear-gradient(135deg, rgba(17, 22, 20, 0.92), rgba(25, 135, 84, 0.35)),
+              url('../img/hero-futsal.jpg') center/cover no-repeat;
+  min-height: 72vh;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid var(--border-subtle);
+}
+
+.hero-badge {
+  background-color: rgba(197, 160, 89, 0.16);
+  border: 1px solid var(--accent-secondary);
+  color: var(--accent-secondary);
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+
+.carousel-item img {
+  height: 430px;
+  object-fit: cover;
+  filter: brightness(0.78);
+}
+
+.carousel-caption {
+  background: rgba(17, 22, 20, 0.78);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+}
+
+
+.product-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-secondary);
+}
+
+.product-card .card-img-top {
+  height: 210px;
+  object-fit: cover;
+}
+
+.product-card .card-text,
+.accordion-body,
+footer p {
+  color: var(--text-muted);
+}
+
+.price-tag {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-secondary);
+}
+
+
+.accordion-item,
+.accordion-button,
+.modal-content,
+.form-control,
+.form-select {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border-color: var(--border-subtle);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(25, 135, 84, 0.18);
+  color: var(--accent-secondary);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border-color: var(--accent-secondary);
+  box-shadow: 0 0 0 0.2rem rgba(197, 160, 89, 0.2);
+}
+
+.footer-custom {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: 60vh;
+    text-align: center;
+  }
+
+  .carousel-item img {
+    height: 260px;
+  }
+}
